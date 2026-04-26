@@ -1,0 +1,29 @@
+id,user_id,date,category,type,amount,emission,unit,label
+1,user_demo,2024-01-01,transport,car_petrol,22.0,4.224,km,Car Petrol
+2,user_demo,2024-01-01,energy,electricity,14.0,3.262,kWh,Electricity
+3,user_demo,2024-01-01,food,omnivore_meal,3,15.0,meals,Omnivore Meal
+4,user_demo,2024-01-01,lifestyle,waste_landfill,0.8,1.68,kg,Waste Landfill
+5,user_demo,2024-01-02,transport,bus,18.0,1.602,km,Bus
+6,user_demo,2024-01-02,energy,lpg,2.5,4.075,litres,LPG
+7,user_demo,2024-01-02,food,vegetarian_meal,3,7.5,meals,Vegetarian Meal
+8,user_demo,2024-01-02,lifestyle,streaming,3.0,0.108,hours,Video Streaming
+9,user_demo,2024-01-03,transport,car_electric,35.0,1.855,km,Car Electric
+10,user_demo,2024-01-03,energy,electricity,10.0,2.33,kWh,Electricity
+11,user_demo,2024-01-03,food,beef,0.25,6.75,kg,Beef
+12,user_demo,2024-01-03,food,vegetables,1.0,2.0,kg,Vegetables
+13,user_demo,2024-01-04,transport,train,45.0,1.845,km,Train
+14,user_demo,2024-01-04,energy,electricity,12.0,2.796,kWh,Electricity
+15,user_demo,2024-01-04,food,vegan_meal,3,4.5,meals,Vegan Meal
+16,user_demo,2024-01-04,lifestyle,clothing_new,1,8.0,items,New Clothing
+17,user_demo,2024-01-05,transport,car_petrol,28.0,5.376,km,Car Petrol
+18,user_demo,2024-01-05,energy,electricity,15.0,3.495,kWh,Electricity
+19,user_demo,2024-01-05,food,chicken,0.4,2.76,kg,Chicken
+20,user_demo,2024-01-05,food,rice,0.3,0.81,kg,Rice
+21,user_demo,2024-01-06,transport,bicycle,12.0,0.0,km,Bicycle
+22,user_demo,2024-01-06,energy,solar,8.0,0.328,kWh,Solar
+23,user_demo,2024-01-06,food,vegetarian_meal,3,7.5,meals,Vegetarian Meal
+24,user_demo,2024-01-06,lifestyle,online_purchase,1,2.0,orders,Online Purchase
+25,user_demo,2024-01-07,transport,car_petrol,20.0,3.84,km,Car Petrol
+26,user_demo,2024-01-07,energy,electricity,11.0,2.563,kWh,Electricity
+27,user_demo,2024-01-07,food,omnivore_meal,3,15.0,meals,Omnivore Meal
+28,user_demo,2024-01-07,lifestyle,waste_recycled,1.2,0.6,kg,Waste Recycled
